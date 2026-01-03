@@ -36,4 +36,12 @@ public class HelloController {
                 "timestamp", DateTimeFormatter.ISO_INSTANT.format(Instant.now())
         );
     }
+
+    @GetMapping("/api/health")
+    public Map<String, String> health() {
+        return Map.of(
+                "status", "UP",
+                "timestamp", DateTimeFormatter.ISO_INSTANT.format(Instant.now())
+        );
+    }
 }
